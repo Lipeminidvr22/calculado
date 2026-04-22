@@ -1,0 +1,48 @@
+.container {
+    background: linear-gradient(rgb(53, 186, 201), rgb(233, 28, 219));
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.imagenss {
+    display: flex;
+    gap: 1000px; 
+    
+}
+
+.imagem {
+    
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+
+
+.imagens {
+    display: flex;
+    gap: 1000px; 
+}
+
+.image {
+    
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+   box-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+
+.resultado{
+    color:#2d0043;
+    font-size: 60px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    margin: 0;
+    box-shadow: 5px 5px 10px rgb(254, 177, 255);
+}
+.h1{
+    color:#230036;
+    font-size: 60px;
+    box-shadow: 5px 5px 10px rgb(255, 131, 253);
+}
